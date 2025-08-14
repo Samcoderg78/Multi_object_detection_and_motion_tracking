@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Ball', 'Bat', 'Batsman', 'Bowler', 'Fielder', 'Gloves', 'Helmet', 'Non-Strike Batsman', 'Umpire', 'Wicket-Keeper', 'Wickets']
+
+roboflow:
+  workspace: my-canvas
+  project: object-detection-52axw
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/my-canvas/object-detection-52axw/dataset/2
